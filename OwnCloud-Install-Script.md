@@ -49,9 +49,9 @@ ___
 # Installing:
 
 There are 2 methods to get the script and run it. Using a mix of WinSCP+PuTTY or just solely using PuTTY  
-Pick only one of the methods.  
+Pick only one of the methods. (I strongly recommend Method 2 - PuTTY only)  
 _**NOTE 1**_: You MUST make sure you edit the script BEFORE running it and modify the IP in the script to match your jails IP.  
-_**NOTE 2**_: When you are asked to define a password for MySQL, [u]BE SURE TO REMEMBER IT[/u]. You will need this later.  
+_**NOTE 2**_: When you are asked to define a password for MySQL, **BE SURE TO REMEMBER IT**. You will need this later.  
 
 ### WinSCP+PuTTY Method:
 

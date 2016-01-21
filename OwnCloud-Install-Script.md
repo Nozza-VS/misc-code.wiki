@@ -1,5 +1,5 @@
 # Owncloud Setup
-##### This how-to is just a revised version of the one over here: http://forums.nas4free.org/viewtopic.php?f=79&t=1565#####  
+##### This how-to is just a revised version of the one over here: http://forums.nas4free.org/viewtopic.php?f=79&t=1565  
 The instructions are essentially the exact same for 10.x but some people have been asking for a new thread so, here it is, updated, a bit cleaner and easier to read for the beginners.  
 I've also updated the script again today to grab the newest OwnCloud at the time of posting, 8.2.2. It works for both Embedded and Full releases.  
 Using a jail for OwnCloud helps prevent unwanted problems when you upgrade NAS4Free as upgrading N4F generally breaks OwnCloud.  

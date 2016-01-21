@@ -1,8 +1,8 @@
 # Owncloud Setup
-##### This how-to is just a revised version of the one over here: http://forums.nas4free.org/viewtopic.php?f=79&t=1565#####
-The instructions are essentially the exact same for 10.x but some people have been asking for a new thread so, here it is, updated, a bit cleaner and easier to read for the beginners.[/size]
-I've also updated the script again today to grab the newest OwnCloud at the time of posting, 8.1.1. It works for both Embedded and Full releases.
-Using a jail for OwnCloud helps prevent unwanted problems when you upgrade NAS4Free as upgrading N4F generally breaks OwnCloud.
+##### This how-to is just a revised version of the one over here: http://forums.nas4free.org/viewtopic.php?f=79&t=1565#####  
+The instructions are essentially the exact same for 10.x but some people have been asking for a new thread so, here it is, updated, a bit cleaner and easier to read for the beginners.  
+I've also updated the script again today to grab the newest OwnCloud at the time of posting, 8.2.2. It works for both Embedded and Full releases.  
+Using a jail for OwnCloud helps prevent unwanted problems when you upgrade NAS4Free as upgrading N4F generally breaks OwnCloud.  
 Installing packages such as OwnCloud is better off in a jail as it also reduces the risk of breaking your NAS4Free system and if something goes severely wrong with a package in a jail, just delete the jail and try again with a fresh one rather than reinstalling the entire N4F system.
 
 
@@ -54,6 +54,8 @@ _**NOTE 1**_: You MUST make sure you edit the script BEFORE running it and modif
 _**NOTE 2**_: When you are asked to define a password for MySQL, [u]BE SURE TO REMEMBER IT[/u]. You will need this later.  
 
 ### WinSCP+PuTTY Method:
+
+**Run INSIDE A Jail**
 
 1. Firstly, [download the script](https://raw.githubusercontent.com/Nostalgist92/misc-code/master/NAS4Free/OwnCloud/owncloud_injail.sh). (Right click > save link as)
 2. Modify the file, editing the "server_ip" to match your jails IP.

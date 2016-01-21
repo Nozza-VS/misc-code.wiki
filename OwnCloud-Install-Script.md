@@ -15,8 +15,8 @@ It is best to do this in a completely fresh jail. This guide will not tell you h
 I highly recommend PuTTY or KiTTY for this, just google one or the other, they are both easy to find or use the links below.  
 
   * __You will need the 'owncloud_injail.sh' script__   
-For method 1 you can download the script by right clicking and choose "save link as"  
-Method 2 doesn't require you to do this as the commands will grab it.
+For method 1 you can download the script by right clicking the link in step 1 and choose "save link as"  
+Method 2 doesn't require you to do this as the commands will grab it.  
 Thanks to fsbruva for the original script. I've just modified it to work with the new pkg install system. If, for some reason, you are using an older version of NAS4Free which still uses pkg_add, head over to the original OwnCloud topic.  
 
 __Optional, but recommended:__
